@@ -30,3 +30,8 @@ The demo page is free to use. Pyth Price Feeds is on the Free plan, the lowest t
 - [Pyth Price Candles](https://docs.vybenetwork.com/reference/get_pyth_price_ohlc_v4.md)
 - [Pyth Price History](https://docs.vybenetwork.com/reference/get_pyth_price_ts_v4.md)
 - [Pyth Product](https://docs.vybenetwork.com/reference/get_pyth_product_v4.md)
+
+## Markdown
+
+- [Home](https://solana-pyth-api.vybenetwork.com/index.md): Markdown version of this page.
+- [Full content](https://solana-pyth-api.vybenetwork.com/llms-full.txt): This page and its docs links in one file.
