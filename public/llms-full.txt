@@ -1,86 +1,37 @@
 # Solana Pyth API
 
-> This file is the text of the site in one place. For the short index, use llms.txt.
+> This file is the text of the site in one place. For the short index, use https://solana-pyth-api.vybenetwork.com/llms.txt.
+
+# Home
+Source: https://solana-pyth-api.vybenetwork.com/
 
 > Explore Solana Pyth API price feeds with the Vybe Solana API: live USD prices, OHLC candles, historical price series, product metadata and oracle tools.
 
-# Solana Pyth API
-Source: https://solana-pyth-api.vybenetwork.com/
+This is a free demo that showcases the Vybe Pyth endpoints. Open it in the browser to test and demo them. Nothing to install. The linked docs pages are the Markdown versions.
 
-Explore Solana Pyth API price feeds with the Vybe Solana API: live USD prices, OHLC
-candles, historical price series, product metadata and oracle tools.
+## What this demo shows
+Pick a Pyth feed and the page shows its live USD price, oracle candles or price history, and the product account next to the chart. Set the resolution and time range, page through the series, and export what is loaded as CSV. Feeds are grouped into crypto, equity, FX, metal, and other from the symbol prefix.
 
-Vybe Oracle reads
+- Live USD price: USD price, confidence, and the 1-hour EMA from the selected feed.
+- OHLC candles: open, high, low, and close from that feed's candle endpoint, not from trades.
+- Price history: timestamped USD price, confidence, and 1-hour EMA.
+- Product metadata: description, asset type, base, quote, and symbol from the product account.
 
-## Live Pyth prices, oracle candles, and history
+## Endpoints this demo calls
+- Pyth Price Feeds: `GET /v4/oracle/pyth/pricefeeds`
+- Pyth Current Price: `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/price`
+- Pyth Price Candles: `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/candles`
+- Pyth Price History: `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/price-ts`
+- Pyth Product: `GET /v4/oracle/pyth/products/{productAddress}`
 
-This free demo showcases the Pyth endpoints. Pick a feed for its live USD price, oracle candles or price history, and the product account next to the chart. Set the range, page the series, and export the loaded rows as CSV.
+The demo page is free to use. Pyth Price Feeds is on the Free plan, the lowest tier. A free API key starts the first calls. Paid plans raise the rate limit.
 
-Feeds are grouped into crypto, equity, FX, metal, and other from the symbol prefix. Search that list, or ask Vybe for a price-feed or product address. A free API key on Vybe is enough to start. Paid plans raise the rate limit.
+## Demo
+- [Solana Pyth API](https://solana-pyth-api.vybenetwork.com/): Free browser demo of the Pyth endpoints. Pick a feed to test the live price, candles, and product account.
 
-### Endpoints Used:
-
-- Pyth Price Feeds `GET /v4/oracle/pyth/pricefeeds`
-
-- Pyth Current Price `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/price`
-
-- Pyth Price Candles `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/candles`
-
-- Pyth Price History `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/price-ts`
-
-- Pyth Product `GET /v4/oracle/pyth/products/{productAddress}`
-
-### Live USD price
-
-USD price, confidence, and the 1-hour EMA from the selected feed's price call.
-
-### OHLC candles
-
-Open, high, low, and close from that Pyth feed's candle endpoint, not from trades.
-
-### Price history
-
-Timestamped USD price, confidence, and 1-hour EMA from the price history call.
-
-### Product metadata
-
-Description, asset type, base, quote, and symbol from the Pyth product account.
-
-Also answered here
-
-### What does selecting a Pyth feed load?
-
-Live USD price, confidence, the 1-hour EMA, the product account, and a candle or history chart.
-
-### How do I get a Vybe API key?
-
-Generate a free API key on Vybe. A free key starts your first calls. Paid plans raise the rate limit.
-
-### Is Pyth Price Feeds on the free plan?
-
-Yes. The Free plan includes Pyth Price Feeds, the lowest tier. A free key can call this feed.
-
-## Remote Filters
-
-## Selected Feed
-
-Pick a feed to load live price, product, and chart.
-
-### Live price
-
-—
-
-### Product
-
-—
-
-## Price Chart
-
-OHLC candles or price history for the selected Pyth feed.
-
-No chart data yet.
-
-## Price Feeds
-
-Each row is a Pyth price feed from Vybe: symbol with category, price-feed account,
-and product account. Select a feed to load live price, product metadata, and chart data.
+## Docs
+- [Pyth Price Feeds](https://docs.vybenetwork.com/reference/get_pyth_price_product_pairs_v4.md)
+- [Pyth Current Price](https://docs.vybenetwork.com/reference/get_pyth_price_v4.md)
+- [Pyth Price Candles](https://docs.vybenetwork.com/reference/get_pyth_price_ohlc_v4.md)
+- [Pyth Price History](https://docs.vybenetwork.com/reference/get_pyth_price_ts_v4.md)
+- [Pyth Product](https://docs.vybenetwork.com/reference/get_pyth_product_v4.md)
