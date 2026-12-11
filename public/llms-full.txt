@@ -10,7 +10,7 @@ Source: https://solana-pyth-api.vybenetwork.com/
 Explore Solana Pyth API price feeds with the Vybe Solana API: live USD prices, OHLC
 candles, historical price series, product metadata and oracle tools.
 
-VybeOracle reads
+Vybe Oracle reads
 
 ## Live Pyth prices, oracle candles, and history
 
@@ -20,15 +20,15 @@ Feeds are grouped into crypto, equity, FX, metal, and other from the symbol pref
 
 ### Endpoints Used:
 
-- Pyth Price FeedsGET /v4/oracle/pyth/pricefeeds
+- Pyth Price Feeds `GET /v4/oracle/pyth/pricefeeds`
 
-- Pyth Current PriceGET /v4/oracle/pyth/pricefeeds/{priceAddress}/price
+- Pyth Current Price `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/price`
 
-- Pyth Price CandlesGET /v4/oracle/pyth/pricefeeds/{priceAddress}/candles
+- Pyth Price Candles `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/candles`
 
-- Pyth Price HistoryGET /v4/oracle/pyth/pricefeeds/{priceAddress}/price-ts
+- Pyth Price History `GET /v4/oracle/pyth/pricefeeds/{priceAddress}/price-ts`
 
-- Pyth ProductGET /v4/oracle/pyth/products/{productAddress}
+- Pyth Product `GET /v4/oracle/pyth/products/{productAddress}`
 
 ### Live USD price
 
