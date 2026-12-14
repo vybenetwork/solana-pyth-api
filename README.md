@@ -10,7 +10,7 @@
 
 Explore Solana Pyth API price feeds with the Vybe Solana API: live USD prices, OHLC candles, historical price series, product metadata and oracle tools.
 
-Try the live demo: [`https://solana-pyth-api.vybenetwork.com`](https://solana-pyth-api.vybenetwork.com?utm_source=pyth-api-readme&utm_medium=referral)
+Try the live demo: [https://solana-pyth-api.vybenetwork.com](https://solana-pyth-api.vybenetwork.com?utm_source=pyth-api-readme&utm_medium=referral)
 
 ![Solana Pyth API app](screenshots/solana-pyth-api-app-demo.jpg)
 
